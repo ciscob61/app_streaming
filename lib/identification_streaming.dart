@@ -54,6 +54,7 @@ class IdentificationStreaming extends StatelessWidget {
                   height: 120,
                   width: double.infinity,
                   fit: BoxFit.cover,
+                  cacheWidth: 320,
                 ),
               ),
               Container(
